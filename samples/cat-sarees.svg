@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Sample placeholder artwork">
+  <defs><pattern id="t" width="80" height="80" patternUnits="userSpaceOnUse"><path d="M40 4 L76 40 L40 76 L4 40 Z" fill="none" stroke="#B18A55" stroke-width="1.5"/>
+     <circle cx="40" cy="40" r="11" fill="none" stroke="#F8F1E7" stroke-width="1.5"/>
+     <circle cx="40" cy="40" r="4" fill="#B18A55"/>
+     <ellipse cx="40" cy="40" rx="17" ry="5" fill="none" stroke="#F8F1E7" stroke-width="1" transform="rotate(0 40 40)"/><ellipse cx="40" cy="40" rx="17" ry="5" fill="none" stroke="#F8F1E7" stroke-width="1" transform="rotate(45 40 40)"/><ellipse cx="40" cy="40" rx="17" ry="5" fill="none" stroke="#F8F1E7" stroke-width="1" transform="rotate(90 40 40)"/><ellipse cx="40" cy="40" rx="17" ry="5" fill="none" stroke="#F8F1E7" stroke-width="1" transform="rotate(135 40 40)"/>
+     <circle cx="4" cy="4" r="2.5" fill="#F8F1E7"/><circle cx="76" cy="4" r="2.5" fill="#F8F1E7"/><circle cx="4" cy="76" r="2.5" fill="#F8F1E7"/><circle cx="76" cy="76" r="2.5" fill="#F8F1E7"/></pattern></defs>
+  <rect width="800" height="1000" fill="#263B5A"/>
+  <rect width="800" height="1000" fill="url(#t)" opacity=".55"/>
+  <rect x="610" y="966" width="170" height="22" rx="2" fill="#F8F1E7" opacity=".92"/>
+  <text x="695" y="981" text-anchor="middle" font-family="Georgia,serif" font-size="11" letter-spacing="2" fill="#702D32">SAMPLE IMAGE</text>
+</svg>

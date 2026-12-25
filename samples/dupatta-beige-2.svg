@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" role="img" aria-label="Sample placeholder illustration: dupatta beige">
+  <defs><pattern id="t" width="80" height="80" patternUnits="userSpaceOnUse"><circle cx="40" cy="40" r="30" fill="none" stroke="#263B5A" stroke-width="1.5"/>
+     <circle cx="40" cy="40" r="20" fill="none" stroke="#702D32" stroke-width="1.5" stroke-dasharray="3 3"/>
+     <path d="M40 40 Q46 26 40 12 Q34 26 40 40" fill="#702D32" opacity=".55" transform="rotate(0 40 40)"/><path d="M40 40 Q46 26 40 12 Q34 26 40 40" fill="#702D32" opacity=".55" transform="rotate(60 40 40)"/><path d="M40 40 Q46 26 40 12 Q34 26 40 40" fill="#702D32" opacity=".55" transform="rotate(120 40 40)"/><path d="M40 40 Q46 26 40 12 Q34 26 40 40" fill="#702D32" opacity=".55" transform="rotate(180 40 40)"/><path d="M40 40 Q46 26 40 12 Q34 26 40 40" fill="#702D32" opacity=".55" transform="rotate(240 40 40)"/><path d="M40 40 Q46 26 40 12 Q34 26 40 40" fill="#702D32" opacity=".55" transform="rotate(300 40 40)"/>
+     <circle cx="40" cy="40" r="4" fill="#263B5A"/></pattern>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F8F1E7"/><stop offset="1" stop-color="#E8DCCB"/></linearGradient>
+  </defs>
+  <rect width="400" height="600" fill="url(#g)"/>
+  <g transform="translate(-120 -160) scale(1.6)">
+    <g fill="url(#t)" stroke="#263B5A" stroke-width="3" stroke-linejoin="round"><path d="M70 110 Q200 40 330 110 L350 520 Q200 570 50 520 Z" /></g>
+  </g>
+  <rect x="0" y="0" width="400" height="600" fill="none" stroke="#B18A55" stroke-width="2" opacity=".5"/>
+  <rect x="110" y="566" width="180" height="22" rx="2" fill="#F8F1E7" opacity=".92"/>
+  <text x="200" y="581" text-anchor="middle" font-family="Georgia,serif" font-size="11" letter-spacing="2" fill="#702D32">SAMPLE IMAGE</text>
+</svg>
